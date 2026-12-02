@@ -5,9 +5,8 @@ export const CONSTANTS = {
   NAVER_BAND: "https://band.us/band/79062839",
   BLOG: "https://blog.naver.com/jntu_korea",
 
-  // 교사지원포털
-  PORTAL_LABEL: "교사지원포털",
-  PORTAL_LINK: "https://tforu.net/",
+  // 인스타그램
+  PORTAL_LABEL: "인스타그램",
 
   // 정보 변경 링크
   INFO_CHNAGE_LINK:
