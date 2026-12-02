@@ -98,12 +98,12 @@ export const Header = () => {
               ),
             )}
 
-            <NavigationMenuItem key={CONSTANTS.PORTAL_LINK}>
+            <NavigationMenuItem key={CONSTANTS.INSTAGRAM}>
               <NavigationMenuLink
                 asChild
                 className={navigationMenuTriggerStyle()}
               >
-                <Link to={CONSTANTS.PORTAL_LINK} target="_blank">
+                <Link to={CONSTANTS.INSTAGRAM} target="_blank">
                   <div className="flex items-center gap-2">
                     {CONSTANTS.PORTAL_LABEL}
                     <ExternalLinkIcon />
@@ -190,7 +190,7 @@ export const Header = () => {
 
                   <SheetClose asChild key={`mobile-${CONSTANTS.PORTAL_LABEL}`}>
                     <NavLink
-                      to={CONSTANTS.PORTAL_LINK}
+                      to={CONSTANTS.INSTAGRAM}
                       target="_blank"
                       className={({ isActive }) =>
                         cn(
